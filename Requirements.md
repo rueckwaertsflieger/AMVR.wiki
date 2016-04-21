@@ -32,4 +32,3 @@ In order to not clutter the presentation screen, aircrafts beyond interest shoul
 ## Time
 Just a simple UTC display, derived from GPS reception.
 
-
