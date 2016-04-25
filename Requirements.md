@@ -1,5 +1,6 @@
 Welcome to the AMVR wiki!
-# Requirements
+
+# **General AMVR Requirements**
 An airfield manager demands information for maintaining security and continuity of ground operations on an airfield.  Needed informations amongst others are:
 * local weather data, with local wind being the most important
 * weather forecast
@@ -31,4 +32,7 @@ In order to not clutter the presentation screen, aircrafts beyond interest shoul
 
 ## Time
 Just a simple UTC display, derived from GPS reception.
+
+## Minimal interaction, a must
+All the same as in-flight, minimal interaction with the information display is a top design goal when designing the flight manager’s virtual radar. Thus, a highly parallel presentation is needed, not to switch between information screens, taking time for user interface control interaction, missing in the manager’s awareness time budget.
 
