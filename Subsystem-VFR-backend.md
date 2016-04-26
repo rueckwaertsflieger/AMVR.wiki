@@ -28,3 +28,5 @@ Thus, the proximity to the airfield is expressed in time needed to enter the air
 * Reading GPS height from live GPS reception.
 * Reading absolute atmospheric pressure from sensor or remote weather station.
 
+The VFR-B is hosted on GitHub https://github.com/Jarthianur/VFR-Backend
+
