@@ -1,2 +1,3 @@
+An abstract of the entire system. Blocks represent devices, software, or subsystems.
 
-![Sketch of the entire system](https://github.com/rueckwaertsflieger/AMVR/blob/master/Systemskizze.pdf)
+![Sketch of entire system](https://github.com/rueckwaertsflieger/AMVR/blob/master/images/Systemskizze.png)
