@@ -7,6 +7,7 @@ To the right you find articles to all subprojects underlying the AMVR's componen
 [OGN receiver and install guide](http://download.glidernet.org/)  
 
 [ADS-B receiver Dump1090 mutability](https://github.com/mutability/dump1090) Binaries available.  
+[Dump1090 mutability make for Dummys](http://blog.wenzlaff.de/?p=6835) To get the latest stuff.   
 [ADS-B receiver ModeSDeco2](http://xdeco.org/?page_id=30) Binaries only.
  
 [RTL SDR driver binaries](https://github.com/steve-m/librtlsdr/releases)   
