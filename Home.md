@@ -3,10 +3,11 @@ To the right you find articles to all subprojects underlying the AMVR's componen
 
 [Virtual Flight Radar Backend](https://github.com/Jarthianur/VirtualFlightRadar-Backend)   
 
-[OGN software install guide](http://wiki.glidernet.org/wiki:manual-installation-guide#toc2)  
+[OGN software install guide](http://wiki.glidernet.org/wiki:manual-installation-guide#toc2) Binaries available.  
 [OGN receiver and install guide](http://download.glidernet.org/)  
 
-[ADS-B receiver](https://github.com/mutability/dump1090)  
+[ADS-B receiver Dump1090 mutability](https://github.com/mutability/dump1090) Binaries available.  
+[ADS-B receiver ModeSDeco2](http://xdeco.org/?page_id=30) Binaries only.
  
 [RTL SDR driver binaries](https://github.com/steve-m/librtlsdr/releases)   
 
