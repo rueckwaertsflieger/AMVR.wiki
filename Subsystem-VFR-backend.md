@@ -4,8 +4,8 @@ The Virtual Flight Radar Backend is a core software subsystem for transcoding da
 ## VFR-B Basic
 Released 25th Apr 2016, the Basic backend provides all the functionalitiy for displaying radar targets with XCSoar.
 
-* Connect to and read SBS messages from SDR ADS-B receiver, typically on TCP port 30003.
-* Connect to and read APRS messages from APRSC server and SDR OGN/Flarm receiver respectively, typically on TCP port 14580.
+* Read SBS messages from SDR ADS-B receiver, typically on TCP port 30003.
+* Read APRS messages from APRSC server and SDR OGN/Flarm receiver respectively, typically on TCP port 14580.
 * Filtering duplicate position reports in case of target is broadcasting via both, transponder and Flarm.
 * Creating Flarm NMEA sentences $PFLAU and $PFLAA for output to XCSoar via TCP port.
 * Creating GPS sentence $GPRMC from static position.
@@ -23,8 +23,8 @@ Thus, the proximity to the airfield is expressed in time needed to enter the air
 
 * Interpolation of target courses expected, when reception lacks temporarily.
 * Computing missing values in radar reception position reports: track, speed over ground, vertical rate.
-* Computing the three values POA, HOA, and TOA.
+* Computing the three values COA, HOA, and TOA.
 * Generating warning levels corresponding to time to TOA less than given thresholds.
 * Reading GPS height from live GPS reception.
-* Reading absolute atmospheric pressure.
+* Reading absolute atmospheric pressure from sensor or remote weather station.
 
