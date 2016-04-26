@@ -1,3 +1,2 @@
-Sketch of the entire system
 
-![](https://drive.google.com/open?id=0BzX4f8QBIYdZaEVJa1piUWJBTHM)
+![Sketch of the entire system](https://github.com/rueckwaertsflieger/AMVR/blob/master/Systemskizze.pdf)
