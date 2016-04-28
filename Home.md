@@ -1,5 +1,9 @@
 # Welcome to the AMVR wiki!
-To the right you find articles to all subprojects underlying the AMVR's components.  Underneath there is a collection of related projects and software sources.
+To the right you find articles to all subprojects underlying the AMVR's components.  Underneath there is a collection of related projects and software sources. 
+***  
+2016 04 28: Introduction plus rough system description on subsystem pages ready. Subsystem implementation articles to follow.
+***
+
 
 [Virtual Flight Radar Backend](https://github.com/Jarthianur/VirtualFlightRadar-Backend)   
 
