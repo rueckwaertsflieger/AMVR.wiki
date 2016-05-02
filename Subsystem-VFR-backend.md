@@ -2,7 +2,7 @@
 The Virtual Flight Radar Backend is a core software subsystem for transcoding data feeds and computing additional data. From the start, transcoding and merging of Flarm and an ADS-B objects for display in XCSoar has been realized. A fully featured version might be expected in spring 2017. 
 
 ## VFR-B Basic
-Released 25th Apr 2016, the Basic backend provides all the functionalitiy for displaying radar targets with XCSoar.
+The basic backend provides all the functionalitiy for displaying radar targets with XCSoar. The first beta arrived at 1st, May 2016.
 
 * Read SBS messages from SDR ADS-B receiver, typically on TCP port 30003.
 * Read APRS messages from APRSC server and SDR OGN/Flarm receiver respectively, typically on TCP port 14580.
