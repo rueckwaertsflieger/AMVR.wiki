@@ -5,11 +5,11 @@ Please do not compare reception ranges with most distant reception sample statis
 
 Concerning ADS-B reception, the choice is more easy, because ADS provides a tremendous advantage in RF link power budget with more than 40dB more than Flarm transmitter do.  Theoretically this will gain a 60 fold range against Flarm regarding the free field attenuation only.  Ample space for use as an airfield manager radar. Thus, any existing ADS-B SDR solution will do the job as long it will output a well documented sentences output for further processing.  Following the development history, the Dump1090 fork, maintained by Oliver Jowett offers some advantages, discussed in detail underneath.
 
-Performance
+Performance   
 Oliver - developer of the mutability branch - has made some improvements in error correction compared to earlier implementations. This results in an overall reception performance.
 
-Vitality
+Vitality   
 Unfortunately, the other Dump1090 including the originator antirez have quit development. Not so Oliver.... 
 
-Server functionality
+Server functionality   
 In some situations no optimal antenna position may be realized. Therefor the keen AMVR builder could involve a second ADS-B SDR receiver. With feeding the primary machine with ADS-B datagrams from another receiving in from another dihedral angle, a 360 degree reception may be realized evne in difficult locations. Dump1090mutability is able to merge streams. 
