@@ -1,5 +1,5 @@
 # VFR-B Virtual Flight Radar Backend
-The Virtual Flight Radar Backend is a core software subsystem for transcoding data feeds and computing additional data. From the start, transcoding and merging of Flarm and an ADS-B objects for display in XCSoar has been realized. A fully featured version might be expected in spring 2017. 
+The Virtual Flight Radar Backend is a core software subsystem for transcoding data feeds and computing additional data. From the start, transcoding and merging of Flarm and an ADS-B objects for display in XCSoar has been realized.
 
 ## VFR-B Basic
 The basic backend provides all the functionalitiy for displaying radar targets with XCSoar. The first beta arrived at 1st, May 2016. The second release occured on 4th, April 2017.
