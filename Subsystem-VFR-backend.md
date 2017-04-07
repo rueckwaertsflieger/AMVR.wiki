@@ -2,7 +2,7 @@
 The Virtual Flight Radar Backend is a core software subsystem for transcoding data feeds and computing additional data. From the start, transcoding and merging of Flarm and an ADS-B objects for display in XCSoar has been realized. A fully featured version might be expected in spring 2017. 
 
 ## VFR-B Basic
-The basic backend provides all the functionalitiy for displaying radar targets with XCSoar. The first beta arrived at 1st, May 2016.
+The basic backend provides all the functionalitiy for displaying radar targets with XCSoar. The first beta arrived at 1st, May 2016. The second release occured on 4th, April 2017.
 
 * Read SBS messages from SDR ADS-B receiver, typically on TCP port 30003.
 * Read APRS messages from APRSC server and SDR OGN/Flarm receiver respectively, typically on TCP port 14580.
@@ -11,7 +11,7 @@ The basic backend provides all the functionalitiy for displaying radar targets w
 * Creating GPS sentence $GPRMC from static position.
 
 ## VFR-B Pro
-Expected in spring 2017, the pro backend system will provide additional functionality for estimating the POA - Probability Of Arrival - of flight targets surrounding the airfield. The POA follows three criteria for estimating the time, an aircraft approaching probably will need to reach at the airfield. For not using static data from manual configuration, GPS data and atmospheric pressure will be read from live feeds for the ease of operation and precise calculation of the POA.  Reading an actual position from a live feed the VFR-B might evolve as a tool for use in-air as well with the latter not being a design target.
+Expected in spring 2018, the pro backend system will provide additional functionality for estimating the POA - Probability Of Arrival - of flight targets surrounding the airfield. The POA follows three criteria for estimating the time, an aircraft approaching probably will need to reach at the airfield. For not using static data from manual configuration, GPS data and atmospheric pressure will be read from live feeds for the ease of operation and precise calculation of the POA.  Reading an actual position from a live feed the VFR-B might evolve as a tool for use in-air as well with the latter not being a design target.
 
 The POA is based on the three following criteria:
 
