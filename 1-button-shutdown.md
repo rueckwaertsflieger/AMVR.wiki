@@ -1,3 +1,3 @@
 # Schematic
-This schematic shows necessary parts to serve the shtudown functionality performed by a shell script called halt.sh. This script makes use of the wiring Pi utility. It is necessary to properly shutdown a headless AMVR machine without sending a sudo shutdown -h now via terminal in a field operation.
+This schematic shows necessary parts to serve the shutdown functionality performed by a shell script called halt.sh. This script makes use of the wiring Pi utility. It is necessary to properly shutdown a headless AMVR machine without sending a sudo shutdown -h now via terminal in a field operation.
 ![1-button-shutdown hardware](https://github.com/rueckwaertsflieger/AMVR/blob/master/images/Reset.png)
