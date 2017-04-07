@@ -1,7 +1,7 @@
 # Welcome to the AMVR wiki!
 To the right you find articles to all subprojects underlying the AMVR's components.  Underneath there is a collection of related projects and software sources. 
 ***  
-2017 04 07: Subsystem 1-button-shutdown added.  
+2017 04 07: Subsystem 1-button-shutdown plus access point subpage added.  
 2016 05 02: Screenshot AMVR Basic added.  
 2016 04 29: Subsystem RF frontend page added.  
 2016 04 28: Introduction plus rough system description on subsystem pages ready.  
