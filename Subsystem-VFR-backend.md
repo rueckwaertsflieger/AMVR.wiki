@@ -6,9 +6,13 @@ The basic backend provides all the functionalitiy for displaying radar targets w
 
 * Read SBS messages from SDR ADS-B receiver, typically on TCP port 30003.
 * Read APRS messages from APRSC server and SDR OGN/Flarm receiver respectively, typically on TCP port 14580.
+* Reading absolute atmospheric pressure from sensor or remote weather station.
+* Shifting ADS-B pressure height concerning live atmospheric pressure in order to correlate GPS height and pressure altitudes.
 * Filtering duplicate position reports in case of target is broadcasting via both, transponder and Flarm.
 * Creating Flarm NMEA sentences $PFLAU and $PFLAA for output to XCSoar via TCP port.
-* Creating GPS sentence $GPRMC from static position.
+* Reading GPS height from live GPS reception.
+* Creating GPS sentence $GPRMC from static position or live reception.
+* Reading wind data from a remote Sensor.
 
 ## VFR-B Pro
 Expected in spring 2018, the pro backend system will provide additional functionality for estimating the POA - Probability Of Arrival - of flight targets surrounding the airfield. The POA follows three criteria for estimating the time, an aircraft approaching probably will need to reach at the airfield. For not using static data from manual configuration, GPS data and atmospheric pressure will be read from live feeds for the ease of operation and precise calculation of the POA.  Reading an actual position from a live feed the VFR-B might evolve as a tool for use in-air as well with the latter not being a design target.
@@ -25,8 +29,8 @@ Thus, the proximity to the airfield is expressed in time needed to enter the air
 * Computing missing values in radar reception position reports: track, speed over ground, vertical rate.
 * Computing the three values COA, HOA, and TOA.
 * Generating warning levels corresponding to time to TOA less than given thresholds.
-* Reading GPS height from live GPS reception.
-* Reading absolute atmospheric pressure from sensor or remote weather station.
+
+
 
 The VFR-B is hosted on GitHub https://github.com/Jarthianur/VFR-Backend
 
