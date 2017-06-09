@@ -6,7 +6,8 @@ The basic backend provides all the functionalitiy for displaying radar targets w
 
 * Read SBS messages from SDR ADS-B receiver, typically on TCP port 30003.
 * Read APRS messages from APRSC server and SDR OGN/Flarm receiver respectively, typically on TCP port 14580.
-* Reading absolute atmospheric pressure from sensor or remote weather station.
+* Read SBS and APRS messages from remote receivers and central servers.
+* Read absolute atmospheric pressure from sensor or remote weather station.
 * Shifting ADS-B pressure height concerning live atmospheric pressure in order to correlate GPS height and pressure altitudes.
 * Filtering duplicate position reports in case of target is broadcasting via both, transponder and Flarm.
 * Creating Flarm NMEA sentences $PFLAU and $PFLAA for output to XCSoar via TCP port.
