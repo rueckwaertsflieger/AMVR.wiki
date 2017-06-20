@@ -1,6 +1,7 @@
 # Welcome to the AMVR wiki!
-To the right you find articles to all subprojects underlying the AMVR's components.  Underneath there is a collection of related projects and software sources. 
+To the right you find articles to all subprojects underlying the AMVR's components.  Underneath you find a collection of related projects and software sources. 
 ***  
+2017 06 20: Core VFR-B release 2.1.0, now realized all functionality needed  
 2017 06 09: Subsystem VFR-B functionality updated  
 2017 04 07: Subsystem 1-button-shutdown plus access point subpage added.  
 2016 05 02: Screenshot AMVR Basic added.  
