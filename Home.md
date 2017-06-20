@@ -18,7 +18,7 @@ A screenshot of the AMVR Basic. It is XCSoar 7preview configured to show no terr
 
 ## Links to related projects
 
-[Virtual Flight Radar Backend](https://github.com/Jarthianur/VirtualFlightRadar-Backend)   
+[Virtual Flight Radar Backend](https://github.com/Jarthianur/VirtualFlightRadar-Backend) Binary available.   
 
 [OGN software install guide](http://wiki.glidernet.org/wiki:manual-installation-guide#toc2) Binaries available.  
 [OGN receiver and install guide](http://download.glidernet.org/)  
