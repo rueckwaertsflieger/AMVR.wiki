@@ -1,12 +1,11 @@
 # Welcome to the AMVR wiki!
-AMVR stands for Airfield Magaer's Virtual Radar, receiving both Flarm as well as ADSS-B targets. It is primarily aimed at gathering information about air traffic for the airfield manager on the ground. Also, some more information is gathered, with the wind measure as the most important one. Most effort was spent for realizing true network-independent operation. However, network ressources are integrated as well.
+AMVR stands for Airfield Magaer's Virtual Radar, receiving both Flarm as well as ADS-B targets. It is primarily aimed at gathering information about air traffic for the airfield manager on the ground. Also, some more information is gathered, with the wind measure as the most important one. Most effort was spent for realizing true network-independent operation. However, network ressources are integrated as well.
 
 From the beginning, the project was aimed at a fully functional radar receiver in mobile operation. So one could use the receiver part as a situation awareness tool in flight with outstanding performance compared to true Flarm devices.
 
-On the ground one might set up an AMVR without local receivers, pulling data from remote receivers or the OGN servers as well.
+On the ground one might set up an AMVR without local receivers, pulling data from remote receivers or the OGN servers as well. To start with reading, consult page [Requirements](https://github.com/rueckwaertsflieger/AMVR/wiki/Requirements)
 
-
-To the right you find articles to all subprojects underlying the AMVR's components.  Underneath you find a collection of related projects and software sources. 
+To the right you find articles to all subprojects underlying the AMVR's components.  Underneath you find a collection of related projects and software sources, with VFR-B as the heart of the system. 
 ***  
 2017 06 20: Core VFR-B release 2.1.0, now realized all functionality needed  
 2017 06 09: Subsystem VFR-B functionality updated  
@@ -15,7 +14,7 @@ To the right you find articles to all subprojects underlying the AMVR's componen
 2016 04 29: Subsystem RF frontend page added.  
 2016 04 28: Introduction plus rough system description on subsystem pages ready.  
 
-Subsystem implementation articles to follow.
+Subsystem implementation articles to follow. If you can't wait for the documentation release, send an email for getting a non finished setup guide.
 ***
 ![](https://github.com/rueckwaertsflieger/AMVR/blob/master/images/Screenshot_2016-05-01-12-14-02.png)
 
