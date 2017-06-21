@@ -7,7 +7,7 @@ There are many possibilities in creating a suitable AMVR housing. In case, you r
 You'll need
 1. a hole plate
 2. a 75mm pipe, probably a plastic sewer tube
-3. top and bottom, allowing for passive venting when mounting the tube perpendicular
+3. top and bottom of the open pipe housing, allowing for passive venting when mounting the tube perpendicular
 4. a tripod, or mast or whatever to mount you AMVR as high as possible
 5. mounting material, namely cable ties and some M4 screws
 
