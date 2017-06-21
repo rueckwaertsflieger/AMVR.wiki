@@ -1,4 +1,11 @@
 # Welcome to the AMVR wiki!
+AMVR stands for Airfield Magaer's Virtual Radar, receiving both Flarm as well as ADSS-B targets. It is primarily aimed at gathering information about air traffic for the airfield manager on the ground. Also, some more information is gathered, with the wind measure as the most important one. Most effort was spent for realizing true network-independent operation. However, network ressources are integrated as well.
+
+From the beginning, the project was aimed at a fully functional radar receiver in mobile operation. So one could use the receiver part as a situation awareness tool in flight with outstanding performance compared to true Flarm devices.
+
+On the ground one might set up an AMVR without local receivers, pulling data from remote receivers or the OGN servers as well.
+
+
 To the right you find articles to all subprojects underlying the AMVR's components.  Underneath you find a collection of related projects and software sources. 
 ***  
 2017 06 20: Core VFR-B release 2.1.0, now realized all functionality needed  
