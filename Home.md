@@ -7,7 +7,7 @@ On the ground one might set up an AMVR without local receivers, pulling data fro
 
 To the right you find articles to all subprojects underlying the AMVR's components.  Underneath you find a collection of related projects and software sources, with VFR-B as the heart of the system. 
 *** 
-news 
+news   
 2017 06 20: Core VFR-B release 2.1.0, now realized all functionality needed  
 2017 06 09: Subsystem VFR-B functionality updated  
 2017 04 07: Subsystem 1-button-shutdown plus access point subpage added.  
